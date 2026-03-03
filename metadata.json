@@ -1,0 +1,7 @@
+{
+  "name": "CinePulse AI",
+  "description": "A futuristic movie discovery platform with AI recommendations, glassmorphic UI, and advanced rating analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

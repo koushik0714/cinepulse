@@ -1,0 +1,23 @@
+--- Database: cinepulse.db ---
+
+Table: users
+(1, 'koushikrdy2007@gmail.com', '$2b$10$29nBrNCMacq0PD6sFELMBO36LwVn7hYONhHz4CTt58hqMdgJLJHxW', 'koushikrdy2007')
+(2, 'test@example.com', '$2b$10$AN9OIPNt0hAps3WpyYJeaOlMm4CqIloDD7uc5M/OpxuGfSRl.O9S2', 'test')
+
+Table: watchlist
+
+Table: ratings
+(1, 1, 224372, 10, None, '2026-03-01 07:56:38')
+(6, 1, 1272837, 5, None, '2026-03-01 08:03:43')
+(7, 1, 1159559, 6, None, '2026-03-01 08:54:32')
+(8, 1, 1396, 10, None, '2026-03-01 08:56:38')
+
+--- Database: instance/cinepulse.db ---
+
+Table: user
+(1, 'koushikrdy2007@gmail.com', '$2b$12$2KE8xpW394lQXHxmoxOJuekOb2Og3jnJGK.x21zBd3fnX.8VN.5k6', 'koushikrdy2007')
+
+Table: rating
+(1, 1, 1159559, 2, '', '2026-03-01 11:19:18')
+(2, 1, 224372, 3, '', '2026-03-01 11:22:12')
+
